@@ -11,7 +11,7 @@ title                    : Asa Tussing
 name                     : Asa Tussing
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Engineering Physics major and Rocketry Project Team member at Cornell University."
+description              : "Engineering Physics major and Rocketry Project Team member at Cornell University"
 
 # Theme and Style
 theme: jekyll-theme-minimal
